@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Box Model Method</title>
+<style>
+ 
+  .main{width:100%; border:2px solid black;}
+  .row{width:100%; display:flex;}
+  .box-100{width:100%; height:150px; border:1px solid black;}
+  .box-50{width:50%; height:150px; border:1px solid black;}
+  .box-33{width:33.33%; height:150px; border:1px solid black;}
+  .box-16{width:16.66%; height:150px; border:1px solid black;}
+  .box-20{width:20%; height:150px; border:1px solid black;}
+  .box-25{width:50%; height:150px; border:1px solid black;}
+
+  
+  .row img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+  }
+</style>
+</head>
+<body>
+<div class="main">
+  <!-- 100% -->
+  <div class="row"><div class="box-100"><img src="https://picsum.photos/seed/1/1200/400"></div></div>
+  
+  <!-- 50% 50% -->
+  <div class="row">
+    <div class="box-50"><img src="https://picsum.photos/seed/2/600/400"></div>
+    <div class="box-50"><img src="https://picsum.photos/seed/3/600/400"></div>
+  </div>
+  
+  <!-- 3 Boxes -->
+  <div class="row">
+    <div class="box-33"><img src="https://picsum.photos/seed/4/400/400"></div>
+    <div class="box-33"><img src="https://picsum.photos/seed/5/400/400"></div>
+    <div class="box-33"><img src="https://picsum.photos/seed/6/400/400"></div>
+  </div>
+  
+  <!-- 6 Boxes -->
+  <div class="row">
+    <div class="box-16"><img src="https://picsum.photos/seed/7/300/300"></div>
+    <div class="box-16"><img src="https://picsum.photos/seed/8/300/300"></div>
+    <div class="box-16"><img src="https://picsum.photos/seed/9/300/300"></div>
+    <div class="box-16"><img src="https://picsum.photos/seed/10/300/300"></div>
+    <div class="box-16"><img src="https://picsum.photos/seed/11/300/300"></div>
+    <div class="box-16"><img src="https://picsum.photos/seed/12/300/300"></div>
+  </div>
+  
+  <!-- 5 Boxes -->
+  <div class="row">
+    <div class="box-20"><img src="https://picsum.photos/seed/13/300/300"></div>
+    <div class="box-20"><img src="https://picsum.photos/seed/14/300/300"></div>
+    <div class="box-20"><img src="https://picsum.photos/seed/15/300/300"></div>
+    <div class="box-20"><img src="https://picsum.photos/seed/16/300/300"></div>
+    <div class="box-20"><img src="https://picsum.photos/seed/17/300/300"></div>
+  </div>
+  
+  <!-- Last 25% -->
+  <div class="row">
+    <div class="box-25"><img src="https://picsum.photos/seed/18/600/300"></div>
+    <div class="box-25"><img src="https://picsum.photos/seed/19/600/300"></div>
+  </div>
+</div>
+</body>
+</html>
